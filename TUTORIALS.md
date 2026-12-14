@@ -135,3 +135,9 @@ The clip stays put. BeatHook uses that instant as a fixed reference for the grid
 **Example** · At 120 BPM in 4/4, aligning to 00:03.250 puts the next bar at 00:05.250. With **1 sec** selected, the next mark is 00:04.250. **Align to track start** resets timed steps to zero.
 
 Chord, Section and Phrase follow detected changes directly. Snap Off has no grid.
+
+## Move a project safely
+
+**Portable privacy** · Open an older portable project → **⇧⌘S** → check **Portable** → choose a neutral filename → save a new copy. Reopen it before moving it to another Mac. From 0.7.2 the new header omits the original path. Existing copies remain unchanged.
+
+Portable includes the entire recording, any embedded audio tags, clip names and history. To send just one excerpt, use **Segments → Share**. Linked projects still store a local file location.
