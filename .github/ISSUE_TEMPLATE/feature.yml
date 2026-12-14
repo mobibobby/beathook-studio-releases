@@ -1,0 +1,36 @@
+name: Request a feature
+description: Suggest a new capability or a change to a workflow.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Please [search existing reports](https://github.com/mobibobby/beathook-studio-releases/issues) first. Remove private details from screenshots and avoid attaching copyrighted audio.
+  - type: textarea
+    attributes:
+      label: "What are you trying to do?"
+      description: "Describe the task and what gets in the way today."
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "How would you like it to work?"
+      description: "Give a concrete example of the change you want."
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Current workaround"
+      description: "Optional. How do you handle this today?"
+    validations:
+      required: false
+  - type: input
+    id: appversion
+    attributes:
+      label: "BeatHook Studio version"
+      description: "BeatHook Studio → About BeatHook Studio"
+  - type: input
+    id: macversion
+    attributes:
+      label: "macOS version"
+      description: "Apple menu → About This Mac"

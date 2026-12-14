@@ -1,0 +1,30 @@
+name: Share feedback
+description: Tell us what works well or where you got stuck.
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Please [search existing reports](https://github.com/mobibobby/beathook-studio-releases/issues) first. Remove private details from screenshots and avoid attaching copyrighted audio.
+  - type: textarea
+    attributes:
+      label: "What would you like us to know?"
+      description: "Which part of BeatHook Studio did you use? What worked well or felt confusing?"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "What would improve the experience?"
+      description: "Optional. A specific example helps."
+    validations:
+      required: false
+  - type: input
+    id: appversion
+    attributes:
+      label: "BeatHook Studio version"
+      description: "BeatHook Studio → About BeatHook Studio"
+  - type: input
+    id: macversion
+    attributes:
+      label: "macOS version"
+      description: "Apple menu → About This Mac"

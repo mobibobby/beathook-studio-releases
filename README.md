@@ -45,6 +45,16 @@ No Xcode or separate model download is required. Treat musical labels as listeni
 > [!IMPORTANT]
 > The preview installer is unsigned and unnotarized. macOS may block it. If it does, leave security settings in place and wait for a signed release.
 
+## Feedback & support
+
+BeatHook Studio is experimental. [Search existing reports](https://github.com/mobibobby/beathook-studio-releases/issues) or choose a form below.
+
+| 🐛 [Report a bug](https://github.com/mobibobby/beathook-studio-releases/issues/new?template=bug.yml) | 💡 [Request a feature](https://github.com/mobibobby/beathook-studio-releases/issues/new?template=feature.yml) | 💬 [Share feedback](https://github.com/mobibobby/beathook-studio-releases/issues/new?template=feedback.yml) |
+|---|---|---|
+| What happened and how to reproduce it | What you want to do and why | What felt easy or confusing |
+
+In **0.6.6 and later**, open the **Help** menu to fill in your app and macOS versions automatically. GitHub requires an account to post. Reports are **public**. Remove private details from screenshots and keep copyrighted audio out of reports.
+
 ## Learn by doing
 
 [Cut eight bars](TUTORIALS.md#1-cut-the-eight-bar-hook) · [Compare hook picks](TUTORIALS.md#2-compare-magic-hooks) · [Make a ringtone](TUTORIALS.md#3-make-a-ringtone) · [Extract audio](TUTORIALS.md#4-take-a-soundtrack-from-video) · [Practice chords](TUTORIALS.md#5-practice-a-chord-change) · [Save and export](TUTORIALS.md#6-save-a-project-and-export-a-set)
@@ -58,6 +68,6 @@ Quit BeatHook Studio and move the app from Applications to Trash. Your projects,
 
 </details>
 
-[Release history and checksums](https://github.com/mobibobby/beathook-studio-releases/releases) · [Report a problem](https://github.com/mobibobby/beathook-studio-releases/issues)
+[Release history and checksums](https://github.com/mobibobby/beathook-studio-releases/releases) · [Feedback & support](#feedback--support)
 
 This public repository hosts installers, guides and demo assets. The app source is maintained separately.

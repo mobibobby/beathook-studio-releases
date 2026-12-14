@@ -1,0 +1,42 @@
+name: Report a bug
+description: Something went wrong or a control behaved unexpectedly.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Please [search existing reports](https://github.com/mobibobby/beathook-studio-releases/issues) first. Remove private details from screenshots and avoid attaching copyrighted audio.
+  - type: textarea
+    attributes:
+      label: "What happened?"
+      description: "Include the control or action that failed."
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Steps to reproduce"
+      description: "Start with the file type and list each step. If possible, try the Afterglow demo."
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "What did you expect?"
+      description: "Describe the result you wanted."
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "Screenshot or extra context"
+      description: "Optional. Crop personal details before attaching a screenshot."
+    validations:
+      required: false
+  - type: input
+    id: appversion
+    attributes:
+      label: "BeatHook Studio version"
+      description: "BeatHook Studio → About BeatHook Studio"
+  - type: input
+    id: macversion
+    attributes:
+      label: "macOS version"
+      description: "Apple menu → About This Mac"
