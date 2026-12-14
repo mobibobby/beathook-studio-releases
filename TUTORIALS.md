@@ -1,0 +1,71 @@
+[← BeatHook Studio](README.md)　 /　 [Download the app](https://github.com/mobibobby/beathook-studio-releases/releases/latest)
+
+# Make your first loop
+
+[**Download Afterglow.wav**](https://raw.githubusercontent.com/mobibobby/beathook-studio-releases/main/assets/Afterglow.wav)　 ·　 48 seconds　 ·　 120 BPM　 ·　 4/4　 ·　 A minor
+
+This original practice track was made for these exercises. If it opens in a player, save the audio file to your Mac. Drop it into BeatHook Studio.
+
+![Afterglow waveform with the melody highlighted between 16 and 32 seconds](assets/map.svg)
+
+## 1. Cut the eight-bar hook
+
+1. Play the track. Listen for the drums at **00:08** and the higher melody at **00:16**.
+2. Choose **Snap → Bar**. If the grid looks different, click **BPM**, set **120 BPM** and **4 beats/bar**, then **Apply**.
+3. Drag across the waveform from **00:16** to **00:32**. For an exact finish, set **Length → 8 bars** after positioning In.
+4. Turn **Loop** on and press **Play Clip**. Check that the melody comes back on the first beat. At this tempo eight bars last **16 seconds**.
+5. Click **Add Clip**, name it **Main hook** and press **Return**. Choose **Update Clip** if shown. Press **⌘S** to save.
+
+![BeatHook Studio in System appearance with the Main hook selected and the intro saved separately](assets/system.png)
+
+To recreate the second clip, choose **New Clip**, select **00:00–00:08**, click **Add Clip** and name it **Intro**. Your list order may differ.
+
+**Hear the seam.** Open **Loop Join → Original**. Compare **Suggested** in Smooth mode for a tiny trim of up to 50 ms. Beat and Bar can remove more to match In’s position in the rhythm. An exact loop may have no trim available. Choose **Cancel** to keep all eight bars or **Apply Out** to accept a change.
+
+## 2. Compare Magic Hooks
+
+**Magic Hooks → click a time → Play Clip**
+
+The first search on a new song uses 15 seconds. On our test Mac, Afterglow returned **00:08** and **00:28**. Listen to how the first pick builds into the melody while the second crosses the breakdown. Suggestions can vary.
+
+- Hover over a time for the ranking cues.
+- Change **Hook picks** to **8 bars**, then click **Magic Hooks** again. **Length** changes the current selection instead.
+- Click **Add Clip** only for a pick you want to keep. For a spoken recording, try **Smart Split** to find quiet gaps.
+
+## 3. Make a ringtone
+
+Select **Main hook** → click the export icon beside its name → choose a format → save.
+
+| Phone | File | Next step |
+|---|---|---|
+| iPhone | M4R | For the GarageBand option in [Apple’s ringtone guide](https://support.apple.com/en-us/118402), export the clip as WAV instead and open it from Files in GarageBand. |
+| Android | M4A | Transfer the file to your phone and [set it as a ringtone](https://support.google.com/files/answer/10018943). |
+
+Both ringtone presets take up to 30 seconds from In. For a longer selection, audition the first 30 seconds before exporting. Setting the tone on the phone is a separate step and has not been tested on hardware.
+
+## 4. Take a soundtrack from video
+
+Drop an MP4 or MOV you have permission to use. Wait for the waveform. Press **⌘E** before selecting a range to export the full first audio track. To save highlights, select each passage and click **Add Clip**, then **⇧⌘E**.
+
+If a video fails to open, check that it contains unprotected audio. Try MP4 with AAC audio. For other codecs the app can use FFmpeg already installed at `/opt/homebrew/bin/ffmpeg` or `/usr/local/bin/ffmpeg`.
+
+## 5. Practice a chord change
+
+Click **Chords** beside Speed. Follow **Am → F → C → G** on Afterglow. Click a chord block to draft its range. Turn on **Loop**, choose **0.5×** and play the clip. Speed affects listening only.
+
+Choose **Snap → Chord** and **Play Track** to move between changes with **J** and **L**. On macOS 27+, try **Structure → Phrases** and click a phrase to hear a longer passage. **Snap → Phrase** makes J and L follow phrase boundaries. A question mark marks an inferred section label.
+
+## 6. Save a project and export a set
+
+| Goal | Action |
+|---|---|
+| Move a clip intact | Drag its title. Use ← or → to shift one Snap step. |
+| Trim by ear | Drag the playhead, then press **I** for In or **O** for Out. Hold Shift while dragging an edge to ignore Snap. |
+| Focus on a short edit | Zoom in and choose **Center Clip**. **Fit** restores the full track. |
+| Keep working tomorrow | **⌘S** saves the project. Keep the source file in place for linked projects. |
+| Move to another Mac | **⇧⌘S → Portable** embeds the audio in one .beathook file. Open it with **⌘O**. |
+| Export every saved clip | **Update Clip → ⇧⌘E**. Choose WAV for further editing or M4A for smaller files. |
+
+**Playback shortcuts**　 J back · K play/pause · L forward · ⇧L loop · Space play/pause · ⇧Space switch track/clip
+
+Press Return after editing a name. J and L need a Snap interval and stay within the active track or clip. For a safe practice area, open **⌘? → Your first clip**.
