@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/icon.png" width="98" alt=""></p>
 <h1 align="center">BeatHook Studio</h1>
 <p align="center"><strong>Find the hook. Cut on the beat. Hear the loop.</strong><br>
-An experimental Mac audio editor for making loops, practice clips and ringtones from your music and videos.</p>
+An experimental Mac editor for songs, interviews, field recordings and audio from video.</p>
 <p align="center"><a href="https://github.com/mobibobby/beathook-studio-releases/releases/latest"><strong>Download for Mac ↗</strong></a>　 ·　 <a href="TUTORIALS.md">Try the demo song</a>　 ·　 <a href="#requirements">Check your Mac</a></p>
 
 <p align="center">Apple Silicon　 ·　 macOS 14+　 ·　 Unsigned preview　 ·　 On-device processing</p>
@@ -9,6 +9,12 @@ An experimental Mac audio editor for making loops, practice clips and ringtones 
 ![Afterglow in BeatHook Studio. The orange selection spans eight bars from 16 to 32 seconds. The chord lane follows the playhead and two clips are saved in Segments.](assets/editor.png)
 
 **Hear what you're looking at.** [Download Afterglow, a 48-second practice track](https://raw.githubusercontent.com/mobibobby/beathook-studio-releases/main/assets/Afterglow.wav) and [recreate the orange loop](TUTORIALS.md#1-cut-the-eight-bar-hook). The melody enters at 00:16. The same four chords come around twice before the melody drops out at 00:32.
+
+## Working with speech or sound effects?
+
+The menu beside the filename shows **Music**, **Speech** or **General Audio**. BeatHook checks short excerpts on your Mac. Mixed recordings can fool detection. Click the type to override it and save the project to keep your choice.
+
+[Trim an interview or sound effect →](TUTORIALS.md#7-trim-an-interview-or-sound-effect)
 
 ## What can I make?
 
@@ -28,7 +34,7 @@ An experimental Mac audio editor for making loops, practice clips and ringtones 
 | | What you need |
 |---|---|
 | Mac | Apple Silicon (M1 or newer). Check **Apple menu → About This Mac → Chip**. Intel builds are unavailable. |
-| System | macOS 14 Sonoma or later. The 0.6.8 build was tested on macOS 27. Earlier versions still need hardware testing. |
+| System | macOS 14 Sonoma or later. The 0.6.9 build was tested on macOS 27. Earlier versions still need hardware testing. |
 | Music analysis | Local tempo, key, chord estimates and hook ranking work without Apple Music Understanding. **macOS 27+** adds detected beats, bars, sections, segments, phrases and predominant key where available. Meter is estimated from detected beats and bars. |
 | Audio | Local files your Mac can decode, including WAV, M4A, MP3 and FLAC. Codec support varies. |
 | Video | Try MP4, MOV or M4V with AAC audio. WebM, MKV, AVI, MPEG and 3GP may need an existing FFmpeg installation. Protected media and streaming links are unsupported. |

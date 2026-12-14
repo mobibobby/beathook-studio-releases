@@ -73,3 +73,14 @@ Choose **Snap → Chord** and **Play Track** to move between changes with **J** 
 **Playback shortcuts**　 J back · K play/pause · L forward · ⇧L loop · Space play/pause · ⇧Space switch track/clip
 
 Press Return after editing a name. J and L need a Snap interval and stay within the active track or clip. For a safe practice area, open **⌘? → Your first clip**.
+
+## 7. Trim an interview or sound effect
+
+![Speech mode with time-based snapping, Smart Split and speed controls](assets/speech.png)
+
+1. Open a local recording. If the type beside the filename is wrong, choose **Speech** for dialogue or **General Audio** for other sounds.
+2. Try **Smart Split** to find pauses. Click a part to preview it. If no gaps appear, drag across the waveform.
+3. Choose **Snap → 100 ms** for fine adjustments. Use **J / K / L** to step back, play or pause, and step forward. **I / O** aligns each edge exactly to the playhead.
+4. Click **Add Clip** and export the clip from its row. **⌘S** saves your project and recording type preference.
+
+Speech and General Audio hide musical controls. A musical Snap setting uses 1 second instead. Loop Join keeps Smooth. Pick **Music** to get beat, bar, chord, structure and hook tools back, or **Automatic** to use local detection.
