@@ -6,12 +6,12 @@ Include the affected version, what happened and steps using synthetic data. For 
 
 ## Installer verification
 
-The 0.7.2 installer is unsigned and unnotarized. Installers through 0.6.9 contained local build paths. Use the latest download. A matching SHA-256 checksum verifies file consistency. It cannot authenticate the publisher. If a checksum differs, stop and report it privately.
+The 0.8.0 installer is unsigned and unnotarized. Installers through 0.6.9 contained local build paths. Use the latest download. A matching SHA-256 checksum verifies file consistency. It cannot authenticate the publisher. If a checksum differs, stop and report it privately.
 
 Download both release files into the same folder. In Terminal, open that folder and run
 
 ```sh
-shasum -a 256 -c BeatHookStudio-0.7.2-arm64.pkg.sha256
+shasum -a 256 -c BeatHookStudio-0.8.0-arm64.pkg.sha256
 ```
 
 Look for **OK** beside the installer name before opening it.
