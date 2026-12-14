@@ -14,13 +14,17 @@ This original practice track was made for these exercises. If it opens in a play
 2. Choose **Snap → Bar**. If the grid looks different, click **BPM**, set **120 BPM** and **4 beats/bar**, then **Apply**.
 3. Drag across the waveform from **00:16** to **00:32**. For an exact finish, set **Length → 8 bars** after positioning In.
 4. Turn **Loop** on and press **Play Clip**. Check that the melody comes back on the first beat. At this tempo eight bars last **16 seconds**.
-5. Click **Add Clip**, name it **Main hook** and press **Return**. Choose **Update Clip** if shown. Press **⌘S** to save.
+5. Click **Add Clip**, click its name in Segments, type **Main hook** and press **Return**. Click the row’s **✓** to keep the revision. Press **⌘S** to save.
 
 ![BeatHook Studio in System appearance with the Main hook selected and the intro saved separately](assets/system.png)
 
 To recreate the second clip, choose **New Clip**, select **00:00–00:08**, click **Add Clip** and name it **Intro**. Your list order may differ.
 
 **Hear the seam.** Open **Loop Join → Original**. Compare **Suggested** in Smooth mode for a tiny trim of up to 50 ms. Beat and Bar can remove more to match In’s position in the rhythm. An exact loop may have no trim available. Choose **Cancel** to keep all eight bars or **Apply Out** to accept a change.
+
+**Try an edit.** Select Main hook. With Bar snapping on, move the playhead between two marks and press **I**. In moves exactly to the playhead. **+** extends to the previous bar and **−** shortens to the next. At Out, the directions reverse.
+
+Use **×** to revert pending edits or **✓** to save a revision. Undo and Redo appear after your first saved change. Each clip keeps five previous revisions in the project. Saving a different edit after Undo clears Redo.
 
 ## 2. Compare Magic Hooks
 
@@ -64,7 +68,7 @@ Choose **Snap → Chord** and **Play Track** to move between changes with **J** 
 | Focus on a short edit | Zoom in and choose **Center Clip**. **Fit** restores the full track. |
 | Keep working tomorrow | **⌘S** saves the project. Keep the source file in place for linked projects. |
 | Move to another Mac | **⇧⌘S → Portable** embeds the audio in one .beathook file. Open it with **⌘O**. |
-| Export every saved clip | **Update Clip → ⇧⌘E**. Choose WAV for further editing or M4A for smaller files. |
+| Export every saved clip | **Save clip ✓ → ⇧⌘E**. Choose WAV for further editing or M4A for smaller files. |
 
 **Playback shortcuts**　 J back · K play/pause · L forward · ⇧L loop · Space play/pause · ⇧Space switch track/clip
 
