@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/icon.png" width="98" alt=""></p>
 <h1 align="center">BeatHook Studio</h1>
 <p align="center"><strong>Find the hook. Cut on the beat. Hear the loop.</strong><br>
-A native Mac audio editor for making loops, practice clips and ringtones from your music and videos.</p>
+An experimental Mac audio editor for making loops, practice clips and ringtones from your music and videos.</p>
 <p align="center"><a href="https://github.com/mobibobby/beathook-studio-releases/releases/latest"><strong>Download for Mac ↗</strong></a>　 ·　 <a href="TUTORIALS.md">Try the demo song</a>　 ·　 <a href="#requirements">Check your Mac</a></p>
 
 <p align="center">Apple Silicon　 ·　 macOS 14+　 ·　 Unsigned preview　 ·　 On-device processing</p>
