@@ -14,7 +14,7 @@ An experimental Mac audio editor for making loops, practice clips and ringtones 
 
 | | Start here | Take it further |
 |---|---|---|
-| **A hook** | Magic Hooks ranks up to three passages by rhythm, energy and contrast. Hover to see why. | Compare 15 or 30 seconds with 8, 12 or 16 bars. Detected sections and phrases help guide picks. |
+| **A hook** | Magic Hooks ranks up to three passages by rhythm, energy and contrast. Picks follow time order. ★ marks the best score. Hover to see why. | Compare 15 or 30 seconds with 8, 12 or 16 bars. Detected sections and phrases help guide picks. |
 | **A practice loop** | Drag the grips, snap to beats or bars and loop the selection at half speed. | Compare Smooth, Beat and Bar in Loop Join. Listen across the seam before moving Out. |
 | **A ringtone** | Pick a start and export up to 30 seconds with softened edges. | Choose M4R for iPhone or M4A for Android. Your longer clip stays intact. |
 | **A set of samples** | Smart Split finds quiet gaps. Keep just the parts you like. | Rename clips inline, undo up to five saved changes per clip and batch-export 24-bit WAV or AAC M4A. |
@@ -28,7 +28,7 @@ An experimental Mac audio editor for making loops, practice clips and ringtones 
 | | What you need |
 |---|---|
 | Mac | Apple Silicon (M1 or newer). Check **Apple menu → About This Mac → Chip**. Intel builds are unavailable. |
-| System | macOS 14 Sonoma or later. The 0.6.7 build was tested on macOS 27. Earlier versions still need hardware testing. |
+| System | macOS 14 Sonoma or later. The 0.6.8 build was tested on macOS 27. Earlier versions still need hardware testing. |
 | Music analysis | Local tempo, key, chord estimates and hook ranking work without Apple Music Understanding. **macOS 27+** adds detected beats, bars, sections, segments, phrases and predominant key where available. Meter is estimated from detected beats and bars. |
 | Audio | Local files your Mac can decode, including WAV, M4A, MP3 and FLAC. Codec support varies. |
 | Video | Try MP4, MOV or M4V with AAC audio. WebM, MKV, AVI, MPEG and 3GP may need an existing FFmpeg installation. Protected media and streaming links are unsupported. |

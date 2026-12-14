@@ -13,7 +13,7 @@ This original practice track was made for these exercises. If it opens in a play
 1. Play the track. Listen for the drums at **00:08** and the higher melody at **00:16**.
 2. Choose **Snap → Bar**. If the grid looks different, click **BPM**, set **120 BPM** and **4 beats/bar**, then **Apply**.
 3. Drag across the waveform from **00:16** to **00:32**. For an exact finish, set **Length → 8 bars** after positioning In.
-4. Turn **Loop** on and press **Play Clip**. Check that the melody comes back on the first beat. At this tempo eight bars last **16 seconds**.
+4. Turn **Loop** on and press **Play Clip**. Check that the melody comes back on the first beat. At this tempo the duration reads **00:16.000 · 8 bars**. Change Snap to Beat to see 32 beats.
 5. Click **Add Clip**, click its name in Segments, type **Main hook** and press **Return**. Click the row’s **✓** to keep the revision. Press **⌘S** to save.
 
 ![BeatHook Studio in System appearance with the Main hook selected and the intro saved separately](assets/system.png)
@@ -32,8 +32,8 @@ Use **×** to revert pending edits or **✓** to save a revision. Undo and Redo 
 
 The first search on a new song uses 15 seconds. On our test Mac, Afterglow returned **00:08** and **00:28**. Listen to how the first pick builds into the melody while the second crosses the breakdown. Suggestions can vary.
 
-- Hover over a time for the ranking cues.
-- Change **Hook picks** to **8 bars**, then click **Magic Hooks** again. **Length** changes the current selection instead.
+- Times run from earliest to latest. ★ marks the highest score. Hover for rank and reasoning. The filled button matches your selection.
+- Choose **8 bars** in the Magic Hooks row. Picks refresh automatically. **Length** changes the current selection instead.
 - Click **Add Clip** only for a pick you want to keep. For a spoken recording, try **Smart Split** to find quiet gaps.
 
 ## 3. Make a ringtone
