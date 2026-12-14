@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **This report will be public.** Please [search existing reports](https://github.com/mobibobby/beathook-studio-releases/issues) first. Remove private details from screenshots and avoid attaching copyrighted audio.
+        **This report will be public.** Please [search existing reports](https://github.com/mobibobby/beathook-studio-releases/issues) first. Your GitHub username will be visible. Omit names, contact details, paths, screenshots, logs, recordings and projects. [Report security problems privately](https://github.com/mobibobby/beathook-studio-releases/security/advisories/new).
   - type: textarea
     attributes:
       label: "What happened?"
@@ -26,8 +26,8 @@ body:
       required: true
   - type: textarea
     attributes:
-      label: "Screenshot or extra context"
-      description: "Optional. Crop personal details before attaching a screenshot."
+      label: "Extra context"
+      description: "Optional. Use text and the demo track to illustrate the problem."
     validations:
       required: false
   - type: input

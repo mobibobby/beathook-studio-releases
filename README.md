@@ -34,7 +34,7 @@ The menu beside the filename shows **Music**, **Speech** or **General Audio**. B
 | | What you need |
 |---|---|
 | Mac | Apple Silicon (M1 or newer). Check **Apple menu → About This Mac → Chip**. Intel builds are unavailable. |
-| System | macOS 14 Sonoma or later. The 0.6.9 build was tested on macOS 27. Earlier versions still need hardware testing. |
+| System | macOS 14 Sonoma or later. The 0.6.10 build was tested on macOS 27. Earlier versions still need hardware testing. |
 | Music analysis | Local tempo, key, chord estimates and hook ranking work without Apple Music Understanding. **macOS 27+** adds detected beats, bars, sections, segments, phrases and predominant key where available. Meter is estimated from detected beats and bars. |
 | Audio | Local files your Mac can decode, including WAV, M4A, MP3 and FLAC. Codec support varies. |
 | Video | Try MP4, MOV or M4V with AAC audio. WebM, MKV, AVI, MPEG and 3GP may need an existing FFmpeg installation. Protected media and streaming links are unsupported. |
@@ -59,7 +59,11 @@ BeatHook Studio is experimental. [Search existing reports](https://github.com/mo
 |---|---|---|
 | What happened and how to reproduce it | What you want to do and why | What felt easy or confusing |
 
-In **0.6.6 and later**, open the **Help** menu to fill in your app and macOS versions automatically. GitHub requires an account to post. Reports are **public**. Remove private details from screenshots and keep copyrighted audio out of reports.
+**Public reports** show your GitHub username and anything you submit. Use the demo track and describe the steps in text. Leave out names, contact details, file paths, screenshots, logs, recordings and project files.
+
+Opening a form from Help (0.6.6+) sends the app and macOS versions to GitHub in the link, even if you never submit. Use the links above to enter versions manually. [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+**Security or privacy concern?** [Report privately](https://github.com/mobibobby/beathook-studio-releases/security/advisories/new). Please omit actual personal data and secrets.
 
 ## Learn by doing
 
@@ -74,6 +78,6 @@ Quit BeatHook Studio and move the app from Applications to Trash. Your projects,
 
 </details>
 
-[Release history and checksums](https://github.com/mobibobby/beathook-studio-releases/releases) · [Feedback & support](#feedback--support)
+[Release notes and checksums](https://github.com/mobibobby/beathook-studio-releases/releases) · [Feedback & support](#feedback--support)
 
 This public repository hosts installers, guides and demo assets. The app source is maintained separately.
