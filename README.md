@@ -10,7 +10,15 @@ An experimental Mac editor for songs, interviews, field recordings and audio fro
 
 **Hear what you're looking at.** [Download Afterglow, a 48-second practice track](https://raw.githubusercontent.com/mobibobby/beathook-studio-releases/main/assets/Afterglow.wav) and [recreate the orange loop](TUTORIALS.md#1-cut-the-eight-bar-hook). The melody enters at 00:16. The same four chords come around twice before the melody drops out at 00:32.
 
-## Share a clip in 0.7.0
+## New in 0.7.1
+
+**↓ Export → Audio settings → Preview → Share or Save As**
+
+Adjust sample rate, channels, AAC bitrate, fades and peak level. [Try an export or align the grid](TUTORIALS.md#preview-a-custom-export).
+
+Automatic detection now samples more of the middle of longer tracks and checks for a steady pulse in uncertain cases. **Snap → Alignment** lets you line up bars, beats or time intervals with the clip start.
+
+## Share a clip
 
 **Speed** now sits next to **Play Track**. It changes listening speed only.
 
@@ -46,7 +54,7 @@ The menu beside the filename shows **Music**, **Speech** or **General Audio**. B
 | | What you need |
 |---|---|
 | Mac | Apple Silicon (M1 or newer). Check **Apple menu → About This Mac → Chip**. Intel builds are unavailable. |
-| System | macOS 14 Sonoma or later. The 0.7.0 build was tested on macOS 27. Earlier versions still need hardware testing. |
+| System | macOS 14 Sonoma or later. The 0.7.1 build was tested on macOS 27. Earlier versions still need hardware testing. |
 | Music analysis | Local tempo, key, chord estimates and hook ranking work without Apple Music Understanding. **macOS 27+** adds detected beats, bars, sections, segments, phrases and predominant key where available. Meter is estimated from detected beats and bars. |
 | Audio | Local files your Mac can decode, including WAV, M4A, MP3 and FLAC. Codec support varies. |
 | Video | Try MP4, MOV or M4V with AAC audio. WebM, MKV, AVI, MPEG and 3GP may need an existing FFmpeg installation. Protected media and streaming links are unsupported. |

@@ -108,3 +108,30 @@ For a different format, click **↓ Export** → choose a preset → **Share** o
 Quick Share and High Quality use 128 kbps for mono. A loop still needs matching musical endpoints. Listen with **Play Clip → Loop** before exporting.
 
 Sharing creates a local temporary copy of the chosen range, including when you cancel. BeatHook removes expired copies after 24 hours while running or on a later launch. Your chosen service handles delivery.
+
+## Preview a custom export
+
+1. Select a saved clip → **↓ Export** → **High Quality**.
+2. Expand **Audio settings**. Try **48 kHz**, **Stereo**, **192 kbps**, then add a **0.5 s** fade out.
+3. Lower your listening volume before trying **Normalize peak to −1 dBFS**. This adjusts the highest sample before encoding. Quiet recordings can get much louder.
+4. **Preview** → adjust → **Preview** again → **Share** or **Save As**.
+
+| Control | What to expect |
+|---|---|
+| Sample rate | Source, 44.1 kHz or 48 kHz |
+| Channels | Preset default, mono or stereo |
+| AAC bitrate | Target only. WAV and Apple Lossless have no bitrate picker. |
+| Fades | Applied inside the clip. Long fades can overlap. Loop and ringtone presets keep at least 8 ms of smoothing on ordinary clips. |
+| Reset | Return to preset defaults. Changing preset or reopening Export also resets adjustments. |
+
+Preview plays a temporary render at normal speed. The row’s quick Share and Export All keep preset defaults.
+
+## Align the grid by ear
+
+**Snap → Bar → Shift-drag the left handle onto a downbeat → Snap → Alignment → Align bars to clip start**
+
+The clip stays put. BeatHook uses that instant as a fixed reference for the grid, even if you later move the handle. This can drift on live music. Reopen **Alignment** to restore automatic timing or the default grid for a manual tempo.
+
+**Example** · At 120 BPM in 4/4, aligning to 00:03.250 puts the next bar at 00:05.250. With **1 sec** selected, the next mark is 00:04.250. **Align to track start** resets timed steps to zero.
+
+Chord, Section and Phrase follow detected changes directly. Snap Off has no grid.
