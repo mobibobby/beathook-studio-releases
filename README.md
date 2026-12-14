@@ -10,6 +10,18 @@ An experimental Mac editor for songs, interviews, field recordings and audio fro
 
 **Hear what you're looking at.** [Download Afterglow, a 48-second practice track](https://raw.githubusercontent.com/mobibobby/beathook-studio-releases/main/assets/Afterglow.wav) and [recreate the orange loop](TUTORIALS.md#1-cut-the-eight-bar-hook). The melody enters at 00:16. The same four chords come around twice before the melody drops out at 00:32.
 
+## Share a clip in 0.7.0
+
+**Speed** now sits next to **Play Track**. It changes listening speed only.
+
+| In Segments | What happens |
+|---|---|
+| **↑ Share** | Send just the saved clip as M4A via AirDrop, Messages or another available macOS service. |
+| **↓ Export** or **⌘E** | Choose one of eight presets, then **Share** or **Save As**. |
+| **⇧⌘E** | Export all saved clips to a folder using one preset. |
+
+[Try sharing the demo hook](TUTORIALS.md#share-a-clip)
+
 ## Working with speech or sound effects?
 
 The menu beside the filename shows **Music**, **Speech** or **General Audio**. BeatHook checks short excerpts on your Mac. Mixed recordings can fool detection. Click the type to override it and save the project to keep your choice.
@@ -27,14 +39,14 @@ The menu beside the filename shows **Music**, **Speech** or **General Audio**. B
 | **A listening study** | Inspect BPM, possible keys and estimated chords. Click a chord to select its range. | Explore meter, sections and phrases on supported Macs. Tap a tempo or set a custom grid. |
 | **Audio from video** | Drop a local video to open its first audio track. | Export the soundtrack or cut it into clips. The original video stays untouched. |
 
-**Keep the edit, decide later.** Save a linked `.beathook` project or embed the audio in a portable copy for another Mac. Your audio and analysis stay on your Mac. No account or cloud upload is needed.
+**Keep the edit, decide later.** Save a linked `.beathook` project or embed the audio in a portable copy for another Mac. Editing and analysis run locally. Sharing sends the rendered clip to the service you choose. No account or cloud upload is needed.
 
 ## Requirements
 
 | | What you need |
 |---|---|
 | Mac | Apple Silicon (M1 or newer). Check **Apple menu → About This Mac → Chip**. Intel builds are unavailable. |
-| System | macOS 14 Sonoma or later. The 0.6.10 build was tested on macOS 27. Earlier versions still need hardware testing. |
+| System | macOS 14 Sonoma or later. The 0.7.0 build was tested on macOS 27. Earlier versions still need hardware testing. |
 | Music analysis | Local tempo, key, chord estimates and hook ranking work without Apple Music Understanding. **macOS 27+** adds detected beats, bars, sections, segments, phrases and predominant key where available. Meter is estimated from detected beats and bars. |
 | Audio | Local files your Mac can decode, including WAV, M4A, MP3 and FLAC. Codec support varies. |
 | Video | Try MP4, MOV or M4V with AAC audio. WebM, MKV, AVI, MPEG and 3GP may need an existing FFmpeg installation. Protected media and streaming links are unsupported. |

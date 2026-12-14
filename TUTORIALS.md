@@ -38,7 +38,7 @@ The first search on a new song uses 15 seconds. On our test Mac, Afterglow retur
 
 ## 3. Make a ringtone
 
-Select **Main hook** → click the export icon beside its name → choose a format → save.
+Select **Main hook** → click **↓ Export** beside its name → choose a ringtone preset → **Save As** or **Share**.
 
 | Phone | File | Next step |
 |---|---|---|
@@ -55,7 +55,7 @@ If a video fails to open, check that it contains unprotected audio. Try MP4 with
 
 ## 5. Practice a chord change
 
-Click **Chords** beside Speed. Follow **Am → F → C → G** on Afterglow. Click a chord block to draft its range. Turn on **Loop**, choose **0.5×** and play the clip. Speed affects listening only.
+Click **Chords** above the playback controls. Follow **Am → F → C → G** on Afterglow. Click a chord block to draft its range. Turn on **Loop**, set **Speed** beside **Play Track** to **0.5×** and play the clip. Speed affects listening only.
 
 Choose **Snap → Chord** and **Play Track** to move between changes with **J** and **L**. On macOS 27+, try **Structure → Phrases** and click a phrase to hear a longer passage. **Snap → Phrase** makes J and L follow phrase boundaries. A question mark marks an inferred section label.
 
@@ -84,3 +84,27 @@ Press Return after editing a name. J and L need a Snap interval and stay within 
 4. Click **Add Clip** and export the clip from its row. **⌘S** saves your project and recording type preference.
 
 Speech and General Audio hide musical controls. A musical Snap setting uses 1 second instead. Loop Join keeps Smooth. Pick **Music** to get beat, bar, chord, structure and hook tools back, or **Automatic** to use local detection.
+
+
+## Share a clip
+
+1. Open the practice track, select **00:16–00:32** and click **Add Clip**.
+2. Check the clip name. It becomes the filename. Save pending changes with **✓**.
+3. Click **↑ Share**. Choose AirDrop and a nearby device, or try another available service. Cancel to send nothing.
+
+For a different format, click **↓ Export** → choose a preset → **Share** or **Save As**.
+
+| Goal | Preset | Result |
+|---|---|---|
+| Message | Quick Share | M4A · 192 kbps stereo |
+| Listen | High Quality | M4A · 256 kbps stereo |
+| Edit | Studio Quality | WAV · 24-bit PCM |
+| Keep a lossless copy | Apple Lossless | M4A · ALAC |
+| Send dialogue | Voice | M4A · 96 kbps mono |
+| Reduce clicks | Loop | WAV · brief fades, same duration |
+| iPhone | iPhone Ringtone | M4R · first 30 seconds at most |
+| Android | Android Ringtone | M4A · first 30 seconds at most |
+
+Quick Share and High Quality use 128 kbps for mono. A loop still needs matching musical endpoints. Listen with **Play Clip → Loop** before exporting.
+
+Sharing creates a local temporary copy of the chosen range, including when you cancel. BeatHook removes expired copies after 24 hours while running or on a later launch. Your chosen service handles delivery.
